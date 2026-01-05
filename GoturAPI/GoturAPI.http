@@ -1,0 +1,6 @@
+@GoturAPI_HostAddress = http://localhost:5032
+
+GET {{GoturAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

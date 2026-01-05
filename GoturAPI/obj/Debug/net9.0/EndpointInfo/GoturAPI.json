@@ -1,0 +1,632 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "GoturAPI",
+    "version": "1.0"
+  },
+  "paths": {
+    "/UrunlerAPI/Mesaj": {
+      "get": {
+        "tags": [
+          "UrunlerAPI"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/UrunlerAPI/Liste": {
+      "get": {
+        "tags": [
+          "UrunlerAPI"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Urunler"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Urunler"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Urunler"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/UrunlerAPI/UrunDetay/{id}": {
+      "get": {
+        "tags": [
+          "UrunlerAPI"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Urunler"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Urunler"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Urunler"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/UrunlerAPI/UrunEkle": {
+      "post": {
+        "tags": [
+          "UrunlerAPI"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIUrun"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIUrun"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/APIUrun"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/UrunlerAPI/Musteriler": {
+      "get": {
+        "tags": [
+          "UrunlerAPI"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Musteriler"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Musteriler"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Musteriler"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/UrunlerAPI/UrunSil/{id}": {
+      "get": {
+        "tags": [
+          "UrunlerAPI"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/WeatherForecast": {
+      "get": {
+        "tags": [
+          "WeatherForecast"
+        ],
+        "operationId": "GetWeatherForecast",
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "APIUrun": {
+        "type": "object",
+        "properties": {
+          "urunId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "urunAd": {
+            "type": "string",
+            "nullable": true
+          },
+          "fiyat": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "kategoriId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "beden": {
+            "type": "string",
+            "nullable": true
+          },
+          "renk": {
+            "type": "string",
+            "nullable": true
+          },
+          "foto": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DateOnly": {
+        "type": "object",
+        "properties": {
+          "year": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "month": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "day": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "dayOfWeek": {
+            "$ref": "#/components/schemas/DayOfWeek"
+          },
+          "dayOfYear": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "dayNumber": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DayOfWeek": {
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "Kategoriler": {
+        "type": "object",
+        "properties": {
+          "kategoriId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "kategori": {
+            "type": "string",
+            "nullable": true
+          },
+          "kdvoran": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "urunlers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Urunler"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Musteriler": {
+        "type": "object",
+        "properties": {
+          "musteriId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "musteri": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "adresi": {
+            "type": "string",
+            "nullable": true
+          },
+          "telefon": {
+            "type": "string",
+            "nullable": true
+          },
+          "vd": {
+            "type": "string",
+            "nullable": true
+          },
+          "vkn": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "vadesi": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "kayitTarihi": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "satislars": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Satislar"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Personeller": {
+        "type": "object",
+        "properties": {
+          "personelId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "personelAdSoyad": {
+            "type": "string",
+            "nullable": true
+          },
+          "girisTarihi": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "telefon": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "satislars": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Satislar"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SatisDetaylari": {
+        "type": "object",
+        "properties": {
+          "satisDetayId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "satısId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "urunId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "satisFiyat": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "iskontoOrani": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "miktar": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "satıs": {
+            "$ref": "#/components/schemas/Satislar"
+          },
+          "urun": {
+            "$ref": "#/components/schemas/Urunler"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Satislar": {
+        "type": "object",
+        "properties": {
+          "satisId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "satisTarihi": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "musteriId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nakliyeTarihi": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "personelId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "musteri": {
+            "$ref": "#/components/schemas/Musteriler"
+          },
+          "personel": {
+            "$ref": "#/components/schemas/Personeller"
+          },
+          "satisDetaylaris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SatisDetaylari"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Urunler": {
+        "type": "object",
+        "properties": {
+          "urunId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "urunAd": {
+            "type": "string",
+            "nullable": true
+          },
+          "fiyat": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "kategoriId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "beden": {
+            "type": "string",
+            "nullable": true
+          },
+          "renk": {
+            "type": "string",
+            "nullable": true
+          },
+          "foto": {
+            "type": "string",
+            "nullable": true
+          },
+          "kategori": {
+            "$ref": "#/components/schemas/Kategoriler"
+          },
+          "satisDetaylaris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SatisDetaylari"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "WeatherForecast": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "$ref": "#/components/schemas/DateOnly"
+          },
+          "temperatureC": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "temperatureF": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "summary": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
